@@ -87,6 +87,85 @@ The assistant then reloaded the page and inspected browser screenshots. The fina
 
 **Assistant task:** Consolidate the complete visible chat history, project state, decisions, validation notes, and future-agent guidance into `AGENTS.md`.
 
+### Chat 5 — Browser-sourced hair product picture
+
+**User:** use a browser to get hair product picture
+
+**Assistant:** Used the browser to search Unsplash for a hair-care product image, opened the selected shampoo image page, and sourced its direct image URL. The image was downloaded locally to `assets/moisturizing-shampoo.jpg`.
+
+The selected image was a minimalist moisturizing shampoo bottle on a neutral background. It was added to the existing best-sellers section as a real photographic feature, replacing the previous CSS-rendered serum artwork.
+
+**User follow-up:** also write its description and benefits
+
+**Assistant:** Updated the feature copy to describe the moisturizing shampoo and added three benefit points:
+
+- Helps repair visible damage
+- Softens hair and reduces frizz
+- Adds deep, lasting nourishment
+
+The feature also includes a photo credit linking to the original Unsplash photographer and image page.
+
+### Chat 6 — Add all attached hair-care pictures
+
+**User:** add all of the pictures
+
+**Assistant:** Copied all 14 attached hair-care pictures into the project under `assets/`. The attached files were AVIF images despite their `.png` attachment names, so they were renamed to `.avif`.
+
+Added a responsive "Hair care collection" gallery to `index.html` with all 14 pictures, lazy loading, descriptive alt text, and numbered captions. Added matching grid, hover, and mobile styles to `style.css`.
+
+Validation:
+
+- Browser page opened successfully from `file:///C:/Users/JAZIB/Desktop/HairCare/index.html`.
+- Browser snapshot showed all 14 gallery images.
+- A browser check confirmed each image loaded with a natural width and height after scrolling to the gallery.
+- A 375px mobile viewport check confirmed the gallery switches to two columns.
+
+### Chat 7 — Add five more attached pictures
+
+**User:** add this
+
+**Assistant:** Added five newly attached hair-care pictures to the existing gallery:
+
+- `hair-product-15.webp`
+- `hair-product-16.webp`
+- `hair-product-17.avif`
+- `hair-product-18.avif`
+- `hair-product-19.avif`
+
+Updated the gallery copy from 14 to 19 pictures and added numbered entries for all five new images. The files were verified by format header: the first two are WebP and the final three are AVIF.
+
+### Chat 8 — Replace the hero orb with an attached image
+
+**User:** div.orb.orb-one this one replace the next one Image from URL
+
+**Assistant:** Replaced the CSS gradient used by `div.orb.orb-one` with the attached image:
+
+- Copied the attached AVIF image to `assets/hero-orb.avif`
+- Updated the `.orb-one` background to use `url("assets/hero-orb.avif") center / cover no-repeat`
+- Preserved the existing 440px circular size, position, blur, and opacity
+
+### Chat 9 — Replace the main hero bottle with an attached image
+
+**User:** div.bottle.bottle-main this replace this Image from URL
+
+**Assistant:** Replaced the main hero bottle’s CSS artwork with the attached image:
+
+- Copied the attached AVIF image to `assets/hero-bottle.avif`
+- Updated `.bottle-main` to use `url("assets/hero-bottle.avif") center / cover no-repeat`
+- Hid the old bottle cap, label, and highlight pseudo-element
+- Preserved the bottle’s existing dimensions, position, rotation, and floor shadow
+
+### Chat 10 — Replace the small hero bottle with an attached image
+
+**User:** Image from URL this replace div.bottle.bottle-small
+
+**Assistant:** Replaced the small hero bottle’s CSS artwork with the attached image:
+
+- Copied the attached AVIF image to `assets/hero-small-bottle.avif`
+- Updated `.bottle-small` to use `url("assets/hero-small-bottle.avif") center / cover no-repeat`
+- Hid the old bottle cap, label, and highlight pseudo-element
+- Preserved the bottle’s existing dimensions, position, rotation, and floor shadow
+
 ## Project Goal
 
 Create a hair product store using only HTML, CSS, and JavaScript.
@@ -127,6 +206,8 @@ Contains:
 - Product ticker
 - Product collection and filters
 - Featured serum section
+- Browser-sourced moisturizing shampoo feature
+- Fourteen-picture hair-care gallery
 - Three-step hair routine
 - Brand philosophy section
 - Newsletter form
@@ -148,6 +229,8 @@ Contains:
 - Mobile breakpoints
 - Reduced-motion support
 - Cart drawer and toast styling
+- Local photographic asset styling
+- Responsive hair-care picture gallery
 
 ### `script.js`
 
