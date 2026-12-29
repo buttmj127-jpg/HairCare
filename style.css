@@ -541,20 +541,29 @@ h1 em, h2 em { color: var(--mint); font-weight: 600; }
 .product-bottle b small { margin-top: 9px; font-family: var(--body); font-size: 5px; letter-spacing: 1px; text-transform: uppercase; }
 .oil {
   height: 220px;
-  background:
-    linear-gradient(90deg, transparent 8%, rgba(255,255,255,.48) 17%, transparent 31%),
-    linear-gradient(100deg,#6c592f,#dac274 42%,#9e7d3d);
+  background: url("assets/product-oil.png") center / cover no-repeat;
   border-radius: 50% 50% 14px 14px;
 }
-.conditioner { width: 125px; height: 205px; border-radius: 18px 18px 10px 10px; }
+.oil i,
+.oil b,
+.oil::before { display: none; }
+.conditioner {
+  width: 125px;
+  height: 205px;
+  border-radius: 18px 18px 10px 10px;
+  background: url("assets/product-conditioner.png") center / cover no-repeat;
+}
+.conditioner i,
+.conditioner b,
+.conditioner::before { display: none; }
 .serum {
   width: 82px;
   height: 240px;
-  background:
-    linear-gradient(90deg, transparent 8%, rgba(255,255,255,.24) 20%, transparent 35%),
-    linear-gradient(100deg,#0d1914,#4b7664 48%,#13241c);
+  background: url("assets/product-serum.png") center / cover no-repeat;
 }
-.serum b { color: #d1ede1; border-color: #89aa9d; }
+.serum i,
+.serum b,
+.serum::before { display: none; }
 .quick-add {
   position: absolute;
   z-index: 5;
